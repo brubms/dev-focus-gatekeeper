@@ -1,0 +1,90 @@
+[
+  {
+    "tema": "Spring Boot",
+    "enunciado": "Qual método HTTP deve ser utilizado para alterações PARCIAIS de recursos em uma API REST?",
+    "opcoes": [
+      "PUT",
+      "POST",
+      "PATCH",
+      "DELETE"
+    ],
+    "indiceRespostaCorreta": 2
+  },
+  {
+    "tema": "Spring Boot",
+    "enunciado": "Qual anotação do Spring é usada para centralizar e tratar exceções globalmente nos Controllers?",
+    "opcoes": [
+      "@ControllerAdvice",
+      "@ExceptionHandler",
+      "@RestControllerAdvice",
+      "@GlobalErrorHandler"
+    ],
+    "indiceRespostaCorreta": 2
+  },
+  {
+    "tema": "JPA Hibernate",
+    "enunciado": "Como solucionar o famoso problema de N+1 queries no Hibernate ao buscar relacionamentos?",
+    "opcoes": [
+      "Usar FetchType.EAGER em tudo",
+      "Usar consulta JPQL com JOIN FETCH",
+      "Usar @Transactional(readOnly = true)",
+      "Desativar o Open Session In View"
+    ],
+    "indiceRespostaCorreta": 1
+  },
+  {
+    "tema": "JPA Hibernate",
+    "enunciado": "Qual mecanismo do Hibernate detecta mudanças em entidades gerenciadas e faz o UPDATE automático?",
+    "opcoes": [
+      "Auto Sync",
+      "Dirty Checking",
+      "First-Level Cache",
+      "Flush Manual"
+    ],
+    "indiceRespostaCorreta": 1
+  },
+  {
+    "tema": "Java Core",
+    "enunciado": "Qual classe do pacote java.time representa apenas Ano, Mês e Dia sem fuso horário nem relógio?",
+    "opcoes": [
+      "LocalDateTime",
+      "Instant",
+      "LocalDate",
+      "ZonedDateTime"
+    ],
+    "indiceRespostaCorreta": 2
+  },
+  {
+    "tema": "Java Core",
+    "enunciado": "O que acontece quando tentamos declarar um método comum dentro de outro método no Java?",
+    "opcoes": [
+      "Compila normalmente",
+      "Gera erro de compilação (métodos não podem ser aninhados)",
+      "Vira um método estático automaticamente",
+      "Executa apenas como lambda"
+    ],
+    "indiceRespostaCorreta": 1
+  },
+  {
+    "tema": "Skyrim",
+    "enunciado": "Qual é o famoso grito (Thu'um) do Dragonborn conhecido como 'Unrelenting Force'?",
+    "opcoes": [
+      "Yol Toor Shul",
+      "Fus Ro Dah",
+      "Wuld Nah Kest",
+      "Tiid Klo Ul"
+    ],
+    "indiceRespostaCorreta": 1
+  },
+  {
+    "tema": "Skyrim",
+    "enunciado": "Qual criatura mística você deve derrotar no topo da montanha Throat of the World?",
+    "opcoes": [
+      "Alduin",
+      "Paarthurnax",
+      "Miraak",
+      "Harkon"
+    ],
+    "indiceRespostaCorreta": 0
+  }
+]
