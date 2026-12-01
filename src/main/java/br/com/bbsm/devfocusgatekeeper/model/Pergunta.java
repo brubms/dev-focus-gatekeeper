@@ -15,6 +15,7 @@ public class Pergunta {
     private String enunciado;
     private List<String> opcoes;
     private int indiceRespostaCorreta;
+    private String explicacao;
 
     public boolean isRespostaCorreta(int indiceEscolhido){
         return this.indiceRespostaCorreta == indiceEscolhido;
